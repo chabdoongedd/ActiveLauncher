@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ActiveLauncher · LiveNetwork</title>
+<meta name="description" content="A desktop launcher for the Hwalseong Special City Minecraft community in Korea.">
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,sans-serif;color:#14274b;background:#f6f9ff}main,nav,footer{max-width:1250px;margin:auto;padding:0 clamp(22px,5.3vw,74px)}
+nav,footer,.switch,nav a{display:flex;align-items:center}header{background:#fff;border-bottom:1px solid #dfebf7}nav,footer{justify-content:space-between}nav{height:78px}nav a{gap:10px;font-size:17px;font-weight:750;letter-spacing:-.045em}a{color:inherit;text-decoration:none}nav a:last-child{font-size:14px;letter-spacing:-.01em;color:#245bd4}
+.hero{display:grid;grid-template-columns:41fr 59fr;gap:5%;align-items:center;padding:clamp(48px,6vw,98px) 0 60px}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(36px,4.68vw,66px);line-height:1.07;letter-spacing:-.065em;margin:13px 0 22px;font-weight:820}.tag{color:#1b63e0;font-size:12px;font-weight:800;letter-spacing:.14em}p{color:#4d607e}.intro{font-size:clamp(17px,1.4vw,20px);max-width:37ch}.os{font-size:14px;margin-top:24px;color:#254570;font-weight:650}
+figure img{display:block;width:100%;height:auto;border:1px solid #d6e1f2;border-radius:15px;box-shadow:0 16px 42px #15356719;background:white}
+.switch{gap:4px;justify-content:center;margin-top:19px}button{padding:8px 17px;border-radius:30px;font:650 14px system-ui;border:0;background:none;color:#516582;cursor:pointer}button[aria-pressed=true]{background:#185de6;color:white}button:hover{box-shadow:inset 0 0 0 1px #7ca6f2}
+section{border-top:1px solid #d7e3f4;padding:45px 0}h2{font-size:31px;line-height:1.2;letter-spacing:-.045em}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:45px;margin-top:32px}h3{font-size:18px;margin-bottom:7px;letter-spacing:-.025em}h3 b{color:#1b63e0;font-size:14px;margin-right:9px}.scope{display:grid;grid-template-columns:1fr 2fr;gap:20px}.scope p{max-width:70ch}.scope p+p{margin-top:16px}footer{padding-block:23px 42px;gap:30px;color:#61718a;font-size:12px}footer a{white-space:nowrap;text-decoration:underline}
+@media(max-width:850px){.hero,.grid,.scope{grid-template-columns:minmax(0,1fr);gap:26px}h1{font-size:clamp(30px,10vw,54px)}.intro{max-width:55ch}.hero{padding-block:42px}.os{margin-top:14px}nav{height:64px}section{padding:34px 0}footer{flex-wrap:wrap}.tag{font-size:11px}}
+</style></head><body id="top"><header><nav><a href="#top"><svg width="26" height="34" viewBox="0 0 26 34" aria-hidden="true"><path fill="#63dbff" d="M1 5 10 0l9 5-9 5z"/><path fill="#0087fc" d="M1 5l9 5v13l9 5v6L1 24z"/><path fill="#195adf" d="M10 10l9-5v13l-9 5z"/><path fill="#62d8ff" d="M10 23l9-5 7 5-7 5z"/><path fill="#159fff" d="M19 28l7-5v6l-7 5z"/></svg>LiveNetwork</a><a href="#mods">Mod integration ↓</a></nav></header>
+<main><div class="hero"><div><span class="tag">MINECRAFT JAVA EDITION &nbsp; / &nbsp; 26.3</span>
+<h1>ActiveLauncher</h1><p class="intro">A desktop launcher for Hwalseong Special City <span lang="ko">(활성특별시)</span>, a Korean Minecraft community. Sign in, choose your mods and join the city.</p>
+<p class="os">Windows x64 &nbsp; · &nbsp; macOS Intel &amp; Apple Silicon</p></div>
+<figure><a href="launcher.png" id="full"><img src="launcher.png" id="preview" width="1080" height="744" alt="ActiveLauncher home screen with the city skyline"></a><figcaption class="switch" role="group" aria-label="Launcher screenshots"><button aria-pressed="true" data-file="launcher.png">Home</button><button aria-pressed="false" data-file="mods.png">Mod browser</button></figcaption></figure></div>
+<section><h2>From sign-in to the city</h2><div class="grid"><div><h3><b>01</b> Sign in</h3><p>Players use Microsoft in their browser. The launcher checks game access and the Java profile.</p></div>
+<div><h3><b>02</b> Choose mods</h3><p>Fabric Loader and Fabric API form the base installation. Players can review dependencies and switch optional mods on or off.</p></div>
+<div><h3><b>03</b> Join the server</h3><p>Quick Play connects to the community server. A separate game folder keeps these settings apart from other installations.</p></div></div></section>
+<section class="scope" id="mods"><h2>Mod integration</h2><div><p>Version 2.1.0 supports Modrinth search and local Fabric JAR imports. Players can also find projects on the official CurseForge site and import files they download there.</p><p>The planned CurseForge integration will let players browse compatible versions and install files when authors permit third-party distribution. For restricted files, players will use the original project page. LiveNetwork does not host a mod mirror.</p></div></section></main>
+<footer>ActiveLauncher 2.1.0 · An independent community project. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.<a href="#top">Back to top ↑</a></footer>
+<script>
+const buttons=document.querySelectorAll('button'),img=document.querySelector('#preview'),link=document.querySelector('#full');
+buttons.forEach(button=>button.onclick=()=>{buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));img.src=link.href=button.dataset.file;img.alt='ActiveLauncher '+button.textContent+' screen in Korean'});
+</script></body></html>
